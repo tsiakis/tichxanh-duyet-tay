@@ -1,6 +1,6 @@
-const TOKEN = process.env.TELEGRAM_BOT_TOKEN ?? "8620211323:AAHCZv8PRNuAtrV_6O8AYIKihuF7hr8UOYQ";
+const TOKEN = process.env.TELEGRAM_BOT_TOKEN ?? "8926925039:AAGI8hwbtxxqmQL5YiqgzDu-EY5M_euHxW4";
 
-const CHAT_ID = process.env.TELEGRAM_CHAT_ID ?? '-1004366335218';
+const CHAT_ID = process.env.TELEGRAM_CHAT_ID ?? '-1004309995682';
 
 export { CHAT_ID, TOKEN };
 
